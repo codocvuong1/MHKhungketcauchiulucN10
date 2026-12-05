@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mô hình khung kết cấu chịu lực cho công trình xây dựng dân dụng — Nhóm 10</title>
+  <!-- Tải stylesheet cục bộ bằng đường dẫn tương đối để chạy offline 100% -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Khung sân khấu cố định 1920x1080 (tỷ lệ 16:9), tự động co giãn vừa màn hình -->
+  <main id="stage" aria-label="Bài thuyết trình Nhóm 10">
+
+    <!-- =====================================================================
+         SLIDE 1: TRANG BÌA (TÁI TẠO ĐÚNG BỐ CỤC VÀ MÀU SẮC FILE MẪU)
+         ===================================================================== -->
+    <section class="slide slide-cover is-active" data-slide="1" aria-label="Trang bìa">
+      <header class="cover-top">
+        <img class="cover-logo-left" src="assets/images/logo_bk_fce.png" alt="Logo Đại học Bách Khoa TP.HCM - Khoa Kỹ thuật Xây dựng">
+        <div class="cover-heading">
+          <p class="cover-heading__univ">ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH</p>
+          <p class="cover-heading__bk">TRƯỜNG ĐẠI HỌC BÁCH KHOA</p>
+          <p class="cover-heading__faculty">KHOA KỸ THUẬT XÂY DỰNG</p>
+          <p class="cover-heading__course">NHẬP MÔN VỀ KĨ THUẬT</p>
+          <div class="cover-group-badge">NHÓM 10</div>
+        </div>
+        <img class="cover-logo-right" src="assets/images/logo_bk.png" alt="Logo Trường Đại học Bách Khoa TP.HCM">
+      </header>
+
+      <div class="cover-middle">
+        <div class="cover-topic-label">ĐỀ TÀI THUYẾT TRÌNH</div>
+        <h1 class="cover-topic-title">MÔ HÌNH KHUNG KẾT CẤU CHỊU LỰC CHO CÔNG TRÌNH XÂY DỰNG DÂN DỤNG</h1>
+        <div class="cover-members-box">
+          <div class="cover-members-grid">
+            <div class="cover-member-item"><span>1. Nguyễn Quốc Thiện</span><span class="cover-member-mssv">2612401</span></div>
+            <div class="cover-member-item"><span>2. Võ Hoàng Thiện</span><span class="cover-member-mssv">2612402</span></div>
+            <div class="cover-member-item"><span>3. Nguyễn Minh Thiện</span><span class="cover-member-mssv">2612400</span></div>
+            <div class="cover-member-item"><span>4. Đặng Phạm Khang Thịnh</span><span class="cover-member-mssv">2612403</span></div>
+            <div class="cover-member-item"><span>5. Nguyễn Hoàng Đức Thiện</span><span class="cover-member-mssv">2612399</span></div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="cover-footer">
+        <p class="cover-footer__gvhd">GVHD: Bùi Phương Trinh</p>
+        <p class="cover-footer__meta">ĐHQG-HCM - TRƯỜNG ĐH Bách Khoa. B1-801, 05/12/2026</p>
+      </footer>
+
+      <div class="slide-number">1/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 2: CHƯƠNG 1 - MỤC TIÊU, YÊU CẦU ĐỀ BÀI VÀ RÀNG BUỘC
+         ===================================================================== -->
+    <section class="slide" data-slide="2" aria-label="Mục tiêu và yêu cầu đề bài">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li class="is-current">Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Giới thiệu &amp; Yêu cầu</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title">Mục tiêu, yêu cầu đề bài và ràng buộc</h2>
+          <ul class="bullet-list">
+            <li><strong>Mục tiêu chịu tải:</strong> mô hình khung nhà bằng tre chịu được tải <strong>trên 50 kg</strong>.</li>
+            <li><strong>Kích thước tối thiểu:</strong> chiều cao mô hình đạt <strong>từ 80 cm trở lên</strong>.</li>
+            <li><strong>Giới hạn vật liệu:</strong> tối đa <strong>140 thanh tre</strong>, đường kính 3 mm, mỗi thanh dài tối đa 60 cm.</li>
+            <li><strong>Ràng buộc liên kết:</strong> nối hoàn toàn bằng <strong>dây thừng</strong>, tuyệt đối <strong>không dùng keo</strong>.</li>
+            <li><strong>Thông số thực tế nhóm:</strong> đã dùng <span class="placeholder">[CẦN ĐIỀN: tổng số thanh tre đã dùng]</span> / 140 thanh; chiều cao <span class="placeholder">[CẦN ĐIỀN: chiều cao thực tế (cm)]</span>.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="media-frame">
+            <img src="assets/images/img_02_mo_hinh.jpg" alt="Mô hình khung kết cấu tre hoàn chỉnh của Nhóm 10">
+          </div>
+          <div class="media-caption">Mô hình khung kết cấu chịu lực bằng tre của Nhóm 10.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">2/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 3: CHƯƠNG 1 - Ý TƯỞNG TỪ BK.B2 (H2) + MÔ HÌNH 3D TƯƠNG TÁC
+         ===================================================================== -->
+    <section class="slide" data-slide="3" aria-label="Ý tưởng thiết kế và mô hình 3D">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li class="is-current">Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Ý tưởng &amp; Mô hình 3D</span>
+      </nav>
+
+      <div class="slide-body slide-body--3d">
+        <div class="col-text">
+          <h2 class="slide-title slide-title--compact">Ý tưởng thiết kế từ tòa nhà BK.B2 (H2)</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Nguồn ý tưởng:</strong> tòa nhà <strong>BK.B2 (H2)</strong> tại khuôn viên ĐHQG-HCM – Trường ĐH Bách Khoa cơ sở 2.</li>
+            <li><strong>Tổ chức kết cấu:</strong> hệ khung đứng đối xứng gồm <strong>1 trụ chính</strong> ở giữa và <strong>4 trụ phụ</strong> ở 4 góc.</li>
+            <li><strong>4 nhóm bộ phận:</strong> Trụ chính, Trụ phụ, Dầm chính (thanh dằn ngang), Thanh chéo.</li>
+            <li><strong>Phân bổ vật liệu:</strong> <span class="placeholder">[CẦN ĐIỀN: số thanh từng nhóm]</span></li>
+          </ul>
+          <div class="note-box">
+            <strong>Thao tác mô hình 3D:</strong> Click <strong>chuột trái</strong> vào khung 3D để tách / gộp bộ phận; <strong>kéo chuột</strong> để xoay góc quan sát.
+          </div>
+        </div>
+
+        <div class="col-media">
+          <!-- Khung 3D tương tác: click chuột trái tại đây không lùi slide -->
+          <div id="viewport-3d" class="viewport-3d" data-no-nav="true" aria-label="Mô hình 3D khung kết cấu tre">
+            <div id="model3d-status" class="viewport-3d__status">Chế độ lắp ghép — Click chuột trái để tách bộ phận</div>
+
+            <!-- Các nhãn bám theo vị trí từng nhóm khi đang tách rời -->
+            <div class="model3d-callouts" aria-hidden="true">
+              <div class="model3d-callout" data-callout="main">Trụ chính: [CẦN ĐIỀN: số thanh]</div>
+              <div class="model3d-callout" data-callout="sub">Trụ phụ: [CẦN ĐIỀN: số thanh]</div>
+              <div class="model3d-callout" data-callout="beam">Dầm chính: [CẦN ĐIỀN: số thanh]</div>
+              <div class="model3d-callout" data-callout="brace">Thanh chéo: [CẦN ĐIỀN: số thanh]</div>
+            </div>
+
+            <!-- Bảng chú giải sắc độ xám hiển thị khi tách rời -->
+            <div class="model3d-legend">
+              <div class="model3d-legend__title">4 nhóm bộ phận (đang tách rời)</div>
+              <div class="model3d-legend__item">
+                <span class="swatch swatch--main"></span>
+                <span class="model3d-legend__name">Trụ chính</span>
+                <span class="placeholder">[CẦN ĐIỀN: số thanh]</span>
+              </div>
+              <div class="model3d-legend__item">
+                <span class="swatch swatch--sub"></span>
+                <span class="model3d-legend__name">Trụ phụ</span>
+                <span class="placeholder">[CẦN ĐIỀN: số thanh]</span>
+              </div>
+              <div class="model3d-legend__item">
+                <span class="swatch swatch--beam"></span>
+                <span class="model3d-legend__name">Dầm chính</span>
+                <span class="placeholder">[CẦN ĐIỀN: số thanh]</span>
+              </div>
+              <div class="model3d-legend__item">
+                <span class="swatch swatch--brace"></span>
+                <span class="model3d-legend__name">Thanh chéo</span>
+                <span class="placeholder">[CẦN ĐIỀN: số thanh]</span>
+              </div>
+            </div>
+
+            <!-- Dự phòng nếu trình duyệt không hỗ trợ WebGL -->
+            <div class="model3d-fallback">
+              <img src="assets/images/img_02_mo_hinh.jpg" alt="Ảnh tĩnh mô hình khung tre thay thế cho 3D">
+              <div class="model3d-fallback__msg">Trình duyệt không hỗ trợ WebGL — đang hiển thị ảnh tĩnh thay thế.</div>
+            </div>
+
+            <!-- Ảnh tĩnh dùng khi xuất PDF -->
+            <img id="model3d-print-img" class="model3d-print-img" src="assets/images/img_02_mo_hinh.jpg" alt="Ảnh mô hình khung tre dùng khi in PDF">
+          </div>
+          <div class="media-caption">Mô hình 3D dựng theo tỷ lệ khung thực tế (4 nhóm bộ phận phân tách).</div>
+        </div>
+      </div>
+
+      <div class="slide-number">3/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 4: CHƯƠNG 2 - THIẾT KẾ KẾT CẤU, CHỊU KÉO/NÉN VÀ GIA CỐ
+         ===================================================================== -->
+    <section class="slide" data-slide="4" aria-label="Cơ sở thiết kế và giải pháp gia cố">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Cơ sở thiết kế &amp; Gia cố</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title slide-title--compact">Thiết kế ban đầu, chịu lực và giải pháp gia cố</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Cấu tạo ban đầu:</strong> 4 trụ nhỏ xung quanh, 1 trụ lớn ở giữa cùng các thanh dằn ngang (4 tầng dầm chính).</li>
+            <li><strong>Nguyên lý áp dụng:</strong> phân bố các thanh theo trạng thái <strong>chịu kéo</strong> và <strong>chịu nén</strong>.</li>
+            <li><strong>Gia cố chống biến dạng:</strong> khi lắp dựng mô hình bị lệch và xoáy 4 trụ, nhóm đã <strong>gia cố ngược lại</strong> để giữ vững.</li>
+            <li><strong>Hệ tam giác:</strong> bố trí thanh chéo chữ X ở các mặt bên và thanh chéo chữ V nối xuống giữa dầm ngang (các tầng dưới).</li>
+            <li><strong>Dây căng bổ trợ:</strong> vừa tiết kiệm số thanh tre (tránh vượt giới hạn), vừa tận dụng lực căng dây ổn định khung.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="media-grid-drawings">
+            <div class="drawing-cell">
+              <img src="assets/images/img_04_mat_ngang.jpg" alt="Bản vẽ mặt bằng hệ khung">
+              <div class="drawing-label">Mặt bằng (thiết kế lý thuyết)</div>
+            </div>
+            <div class="drawing-cell">
+              <img src="assets/images/img_04_mat_dung.jpg" alt="Bản vẽ mặt đứng và giằng chéo">
+              <div class="drawing-label">Mặt đứng &amp; hệ giằng tam giác</div>
+            </div>
+            <div class="drawing-cell drawing-cell--wide">
+              <img src="assets/images/img_04_cot_loi.jpg" alt="Sơ đồ phương án thiết kế lý thuyết cột lõi chính">
+              <div class="drawing-label">Sơ đồ lý thuyết cột lõi chính (số liệu 84 cm, 36 trục là phương án thiết kế)</div>
+            </div>
+          </div>
+          <div class="media-caption">Bộ 3 bản vẽ thiết kế lý thuyết khung kết cấu của nhóm.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">4/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 5: CHƯƠNG 3 - VẬT LIỆU VÀ PHƯƠNG PHÁP LIÊN KẾT
+         ===================================================================== -->
+    <section class="slide" data-slide="5" aria-label="Vật liệu và phương pháp liên kết">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Vật liệu &amp; Liên kết</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title slide-title--compact">Vật liệu và phương pháp liên kết không keo</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Tre tự nhiên Ø 3 mm:</strong> đã qua xử lý chống mối mọt tại nhà máy, chiều dài thanh tối đa 60 cm.</li>
+            <li><strong>Dây thừng 2 mm:</strong> quấn dày và chặt tại các đoạn <strong>nối chồng của trụ chính và trụ phụ</strong>.</li>
+            <li><strong>Dây thừng 2,5 mm (dây gói quà):</strong> dùng để buộc các khớp dầm ngang và thanh chéo; không sử dụng keo.</li>
+            <li><strong>Kỹ thuật cột khớp khung:</strong> thắt <strong>nhiều nút đối nhau</strong> quanh cùng một vị trí thay vì quấn và siết vòng.</li>
+            <li><strong>Đặc điểm thực tế:</strong> thao tác nhanh, nhưng lực siết giữa các nút khó đồng đều giữa các vị trí.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="placeholder-img">
+            <div class="placeholder-img__icon">ẢNH</div>
+            <div class="placeholder-img__file">[CẦN ĐIỀN: assets/images/img_05.jpg]</div>
+            <div class="placeholder-img__desc">Ảnh cận cảnh thanh tre Ø 3 mm, dây thừng 2 mm / 2,5 mm và khớp thắt nhiều nút đối nhau.</div>
+          </div>
+          <div class="media-caption">Minh họa vật liệu tre, dây thừng và nút buộc thực tế (chờ bổ sung ảnh).</div>
+        </div>
+      </div>
+
+      <div class="slide-number">5/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 6: CHƯƠNG 3 - QUÁ TRÌNH THI CÔNG THỰC TẾ
+         ===================================================================== -->
+    <section class="slide" data-slide="6" aria-label="Quá trình thi công thực tế">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Quá trình thi công</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title">Quá trình thi công thực tế</h2>
+          <ul class="bullet-list">
+            <li><strong>Tổ chức công việc:</strong> không có quy trình chuẩn hóa cố định; nhóm <strong>chia người ra cột</strong> song song các cụm.</li>
+            <li><strong>Trình tự lắp dựng:</strong> ghép khung 4 trụ phụ với các lớp dầm ngang trước để định hình khung ngoài.</li>
+            <li><strong>Hoàn thiện hệ chịu lực:</strong> lắp trụ chính vào tâm khung, sau đó bổ sung thanh chéo tam giác và dây căng gia cố.</li>
+            <li><strong>Thời gian thực hiện:</strong> <span class="placeholder">[CẦN ĐIỀN: tổng thời gian thi công]</span></li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="media-frame">
+            <img src="assets/images/img_06_thi_cong.jpg" alt="Các thành viên Nhóm 10 chia nhau cột khung tre">
+          </div>
+          <div class="media-caption">Thành viên Nhóm 10 trực tiếp lắp dựng và cột các thanh khung ngoài.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">6/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 7: CHƯƠNG 4 - PHƯƠNG PHÁP THỰC NGHIỆM THỬ TẢI
+         ===================================================================== -->
+    <section class="slide" data-slide="7" aria-label="Phương pháp thử tải">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Phương pháp thử tải</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title">Phương pháp thực nghiệm thử tải</h2>
+          <ul class="bullet-list">
+            <li><strong>Hệ vật gia tải:</strong> một <strong>thùng gỗ</strong> đặt trực tiếp lên đỉnh mô hình và các tập <strong>sách đề in trên giấy A4</strong> (tại KTX tòa AH).</li>
+            <li><strong>Trình tự thử tải:</strong> đặt thùng gỗ cân bằng ở đỉnh khung, sau đó tăng dần lượng sách bên trong và quan sát phản ứng khung.</li>
+            <li><strong>Cách xác định khối lượng:</strong> <span class="placeholder">[CẦN ĐIỀN: cách cân khối lượng thùng gỗ và từng tập sách]</span></li>
+            <li><strong>Giữ ổn định khi thử:</strong> căn chỉnh vị trí đặt tải ngay tâm đỉnh trụ chính để hạn chế lệch tâm đột ngột.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="media-frame">
+            <img src="assets/images/img_07_tai_trong.jpg" alt="Thùng gỗ chứa các tập sách đề giấy A4 chuẩn bị thử tải">
+          </div>
+          <div class="media-caption">Thùng gỗ và sách đề khổ A4 sử dụng trong quá trình thử tải.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">7/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 8: CHƯƠNG 4 - KẾT QUẢ THỬ TẢI HIỆN TẠI (~35 KG)
+         ===================================================================== -->
+    <section class="slide" data-slide="8" aria-label="Kết quả thử tải">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Kết quả thử nghiệm</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title slide-title--compact">Kết quả thử tải hiện tại</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Trạng thái trung thực:</strong> mô hình hiện đang thử nghiệm ở mức <strong>xấp xỉ 35 kg</strong> (chưa đạt mục tiêu 50 kg).</li>
+            <li><strong>Tải tối đa &amp; vị trí hỏng:</strong> <span class="placeholder">[CẦN ĐIỀN: mức tải tối đa và vị trí hỏng nếu có]</span></li>
+          </ul>
+          <table class="data-table" aria-label="Bảng ghi nhận tải và quan sát">
+            <thead>
+              <tr>
+                <th>Mức tải (kg)</th>
+                <th>Thời gian giữ</th>
+                <th>Quan sát trạng thái khung</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="placeholder">[CẦN ĐIỀN: mức 1]</span></td>
+                <td><span class="placeholder">[CẦN ĐIỀN]</span></td>
+                <td><span class="placeholder">[CẦN ĐIỀN: quan sát mức 1]</span></td>
+              </tr>
+              <tr>
+                <td><span class="placeholder">[CẦN ĐIỀN: mức 2]</span></td>
+                <td><span class="placeholder">[CẦN ĐIỀN]</span></td>
+                <td><span class="placeholder">[CẦN ĐIỀN: quan sát mức 2]</span></td>
+              </tr>
+              <tr>
+                <td>~35 kg (hiện tại)</td>
+                <td><span class="placeholder">[CẦN ĐIỀN]</span></td>
+                <td><span class="placeholder">[CẦN ĐIỀN: quan sát ở ~35 kg]</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="col-media">
+          <div class="media-frame">
+            <img src="assets/images/img_08_thu_tai.jpg" alt="Thử tải thực tế bằng thùng gỗ đặt lên đỉnh mô hình">
+          </div>
+          <div class="media-caption">Đặt thùng gỗ lên đỉnh mô hình trong buổi thử tải thực tế.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">8/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 9: CHƯƠNG 4 - ĐÁNH GIÁ BIẾN DẠNG VÀ NGUYÊN NHÂN
+         ===================================================================== -->
+    <section class="slide" data-slide="9" aria-label="Đánh giá biến dạng">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Đánh giá biến dạng</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <h2 class="slide-title slide-title--compact">Đánh giá biến dạng và nguyên nhân</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Biến dạng ở cột nhỏ:</strong> xuất hiện hiện tượng <strong>cong ra ngoài</strong> và <strong>cong vào trong</strong> dọc theo các cột phụ.</li>
+            <li><strong>Xoáy tổng thể khung:</strong> cả <strong>4 khung mặt bên bị xoáy</strong>, dẫn đến tình trạng mô hình không đứng vững tự nhiên.</li>
+            <li><strong>Nguyên nhân từ cách cột:</strong> việc thiếu quy trình chuẩn hóa và một số nút <strong>cột quá siết</strong> làm kéo lệch thanh, tạo <strong>sai số hàng loạt</strong>.</li>
+            <li><strong>Xử lý tại chỗ:</strong> nhóm gia cố ngược chiều xoáy bằng các thanh chéo tam giác và dây căng để ổn định lại khung.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="media-frame">
+            <img src="assets/images/img_09_bien_dang.jpg" alt="Quan sát mô hình tre trong quá trình chịu tải">
+          </div>
+          <div class="media-caption">Kiểm tra phản ứng khung và độ ổn định các cột khi đặt tải lên đỉnh.</div>
+        </div>
+      </div>
+
+      <div class="slide-number">9/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 10: KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM (BẢN NHÁP ĐỀ XUẤT ĐÃ DUYỆT)
+         ===================================================================== -->
+    <section class="slide" data-slide="10" aria-label="Kết luận và bài học kinh nghiệm">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Tổng kết &amp; Bài học</span>
+      </nav>
+
+      <div class="slide-body">
+        <div class="col-text">
+          <span class="tag-draft">[ĐỀ XUẤT – chờ xác nhận]</span>
+          <h2 class="slide-title slide-title--compact">Kết luận và bài học kinh nghiệm</h2>
+          <ul class="bullet-list bullet-list--compact">
+            <li><strong>Ưu điểm:</strong> tuân thủ đúng ràng buộc không dùng keo; kết hợp giằng tam giác và dây căng giúp tiết kiệm thanh tre; bước đầu chịu tải xấp xỉ 35 kg.</li>
+            <li><strong>Hạn chế &amp; sai sót:</strong> chưa đạt mục tiêu trên 50 kg; thiếu quy trình chuẩn hóa, chia người cột tự do và cột quá siết gây sai số hàng loạt, cong cột nhỏ và xoáy 4 khung.</li>
+            <li><strong>Hướng cải thiện:</strong> chuẩn hóa đo cắt, đánh dấu vị trí nút và lực siết đồng đều giữa các thành viên; cân chỉnh độ thẳng đứng 4 trụ và mặt phẳng đỉnh trước khi tăng tải lên trên 50 kg.</li>
+          </ul>
+        </div>
+        <div class="col-media">
+          <div class="placeholder-img">
+            <div class="placeholder-img__icon">ẢNH</div>
+            <div class="placeholder-img__file">[CẦN ĐIỀN: assets/images/img_10.jpg]</div>
+            <div class="placeholder-img__desc">Ảnh tập thể Nhóm 10 cùng mô hình khung kết cấu tre hoàn chỉnh.</div>
+          </div>
+          <div class="media-caption">Ảnh lưu niệm Nhóm 10 và sản phẩm (chờ bổ sung ảnh).</div>
+        </div>
+      </div>
+
+      <div class="slide-number">10/11</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 11: CẢM ƠN (ẨN THANH CHƯƠNG)
+         ===================================================================== -->
+    <section class="slide slide-thanks" data-slide="11" aria-label="Cảm ơn">
+      <div class="thanks-rule" aria-hidden="true"></div>
+      <h2 class="thanks-title">CẢM ƠN ĐÃ LẮNG NGHE</h2>
+      <p class="thanks-sub">Trân trọng cảm ơn cô Bùi Phương Trinh và các bạn đã theo dõi phần trình bày của Nhóm 10.</p>
+      <p class="thanks-meta">
+        Đề tài: Mô hình khung kết cấu chịu lực cho công trình xây dựng dân dụng<br>
+        Khoa Kỹ thuật Xây dựng — Trường Đại học Bách Khoa (ĐHQG-HCM)
+      </p>
+      <div class="slide-number">11/11</div>
+    </section>
+
+  </main>
+
+  <!-- Nạp Three.js r128 bản UMD (không module) rồi nạp script mô hình 3D và điều khiển slide -->
+  <script src="assets/libs/three.min.js"></script>
+  <script src="assets/js/model3d.js"></script>
+  <script src="assets/js/slides.js"></script>
+</body>
+</html>

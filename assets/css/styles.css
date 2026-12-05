@@ -1,0 +1,955 @@
+/* ==========================================================================
+   BỘ SLIDE THUYẾT TRÌNH NHẬP MÔN VỀ KĨ THUẬT - NHÓM 10
+   Phong cách tối giản học thuật (đen, trắng, sắc độ xám) + Trang bìa theo mẫu
+   ========================================================================== */
+
+/* --- 1. KHAI BÁO FONT OFFLINE (BE VIETNAM PRO) --- */
+/* vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-400-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-500-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-600-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* vietnamese */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-700-vietnamese.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/be-vietnam-pro-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* --- 2. BIẾN GIAO DIỆN & THIẾT LẬP CHUNG --- */
+:root {
+  --font-main: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  --stage-scale: 1;
+  --color-black: #111111;
+  --color-text: #1A1A1A;
+  --color-muted: #555555;
+  --color-light-muted: #888888;
+  --color-border: #D8D8D8;
+  --color-surface: #F4F4F4;
+  --color-white: #FFFFFF;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #141414;
+  font-family: var(--font-main);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+}
+
+/* --- 3. KHUNG SÂN KHẤU 1920x1080 TỶ LỆ 16:9 CỐ ĐỊNH --- */
+#stage {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 1920px;
+  height: 1080px;
+  transform: translate(-50%, -50%) scale(var(--stage-scale, 1));
+  transform-origin: center center;
+  background-color: var(--color-white);
+  overflow: hidden;
+}
+
+/* --- 4. CÁC SLIDE & HIỆU ỨNG MỜ DẦN 0.4 GIÂY --- */
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* --- 5. THANH NHẬN DIỆN CHƯƠNG (SLIDE 2 - 10) --- */
+.chapter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 80px 18px;
+  border-bottom: 1px solid #E2E2E2;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.chapter-steps {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chapter-steps li {
+  color: var(--color-light-muted);
+  font-weight: 500;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+}
+
+.chapter-steps li.sep {
+  color: #CCCCCC;
+  padding-bottom: 6px;
+}
+
+.chapter-steps li.is-current {
+  color: var(--color-black);
+  font-weight: 700;
+  border-bottom-color: var(--color-black);
+}
+
+.chapter-topic {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+/* --- 6. BỐ CỤC NỘI DUNG 2 CỘT NHẤT QUÁN (SLIDE 2 - 10) --- */
+.slide-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  padding: 40px 80px 72px;
+  min-height: 0;
+}
+
+.slide-body--3d {
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 48px;
+}
+
+.col-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.slide-title {
+  margin: 0 0 28px 0;
+  font-size: 56px;
+  line-height: 1.18;
+  font-weight: 700;
+  color: var(--color-black);
+  letter-spacing: -0.015em;
+}
+
+.slide-title--compact {
+  font-size: 52px;
+  margin-bottom: 24px;
+}
+
+.bullet-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bullet-list li {
+  position: relative;
+  padding-left: 30px;
+  font-size: 32px;
+  line-height: 1.44;
+  color: var(--color-text);
+  font-weight: 400;
+}
+
+.bullet-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 11px;
+  height: 11px;
+  background-color: var(--color-black);
+}
+
+.bullet-list--compact {
+  gap: 16px;
+}
+
+.bullet-list--compact li {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.bullet-list--compact li::before {
+  top: 15px;
+}
+
+.bullet-list strong {
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.note-box {
+  margin-top: 24px;
+  padding: 18px 24px;
+  background-color: var(--color-surface);
+  border-left: 4px solid var(--color-black);
+  font-size: 28px;
+  line-height: 1.42;
+  color: var(--color-text);
+}
+
+.note-box strong {
+  color: var(--color-black);
+}
+
+/* --- 7. VÙNG ẢNH MINH HỌA (GIỮ MÀU ẢNH GỐC) --- */
+.col-media {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+.media-frame {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FAFAFA;
+  border: 1px solid var(--color-border);
+  padding: 16px;
+  overflow: hidden;
+}
+
+.media-frame img {
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.media-caption {
+  margin-top: 12px;
+  font-size: 22px;
+  line-height: 1.35;
+  color: var(--color-muted);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Ghép 3 ảnh bản vẽ trong cùng 1 vùng minh họa ở Slide 4 */
+.media-grid-drawings {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1.05fr 0.95fr;
+  gap: 14px;
+  background-color: #FAFAFA;
+  border: 1px solid var(--color-border);
+  padding: 14px;
+}
+
+.drawing-cell {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.drawing-cell--wide {
+  grid-column: 1 / -1;
+}
+
+.drawing-cell img {
+  max-width: 100%;
+  max-height: calc(100% - 28px);
+  object-fit: contain;
+  display: block;
+}
+
+.drawing-label {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-muted);
+  line-height: 1.2;
+}
+
+/* --- 8. PLACEHOLDER NÉT ĐỨT DỄ TÌM & CHỈNH SỬA --- */
+.placeholder {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 2px dashed #666666;
+  background-color: #EFEFEF;
+  color: var(--color-black);
+  font-weight: 600;
+  font-size: 0.92em;
+  line-height: 1.35;
+}
+
+.placeholder-img {
+  flex: 1;
+  min-height: 0;
+  border: 3px dashed #777777;
+  background-color: #F4F4F4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+  gap: 18px;
+}
+
+.placeholder-img__icon {
+  width: 84px;
+  height: 84px;
+  border: 2px solid #666666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #555555;
+  background-color: #FFFFFF;
+}
+
+.placeholder-img__file {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--color-black);
+  padding: 8px 18px;
+  border: 2px dashed #777777;
+  background-color: #FFFFFF;
+}
+
+.placeholder-img__desc {
+  font-size: 26px;
+  line-height: 1.45;
+  color: var(--color-muted);
+  max-width: 640px;
+}
+
+/* --- 9. BẢNG SỐ LIỆU TỐI GIẢN (SLIDE 8) --- */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+  font-size: 26px;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #BDBDBD;
+  padding: 14px 18px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.data-table th {
+  background-color: #EBEBEB;
+  color: var(--color-black);
+  font-weight: 700;
+  font-size: 26px;
+}
+
+.data-table td {
+  background-color: #FFFFFF;
+  color: var(--color-text);
+}
+
+/* --- 10. NHÃN ĐỀ XUẤT Ở SLIDE 10 --- */
+.tag-draft {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 14px;
+  border: 1px solid #555555;
+  background-color: #F2F2F2;
+  font-size: 22px;
+  font-weight: 700;
+  color: #222222;
+  align-self: flex-start;
+}
+
+/* --- 11. SỐ TRANG GÓC DƯỚI PHẢI (1/11 .. 11/11) --- */
+.slide-number {
+  position: absolute;
+  right: 52px;
+  bottom: 24px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #666666;
+  letter-spacing: 0.02em;
+  z-index: 5;
+}
+
+/* --- 12. SLIDE 1: TRANG BÌA TÁI TẠO ĐÚNG MẪU PDF --- */
+.slide-cover {
+  background-color: #F3F7F7;
+  padding: 36px 56px 34px;
+  justify-content: space-between;
+}
+
+.cover-top {
+  display: grid;
+  grid-template-columns: 240px 1fr 240px;
+  align-items: start;
+  gap: 20px;
+}
+
+.cover-logo-left {
+  width: 206px;
+  height: auto;
+  display: block;
+  margin-left: 16px;
+  margin-top: 4px;
+}
+
+.cover-logo-right {
+  width: 206px;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: 16px;
+  margin-top: 4px;
+}
+
+.cover-heading {
+  text-align: center;
+  padding-top: 4px;
+}
+
+.cover-heading__univ {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: #1487D9;
+  letter-spacing: 0.01em;
+}
+
+.cover-heading__bk {
+  margin: 4px 0 0 0;
+  font-size: 62px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #032A90;
+}
+
+.cover-heading__faculty {
+  margin: 4px 0 0 0;
+  font-size: 52px;
+  line-height: 1.18;
+  font-weight: 700;
+  color: #032A90;
+}
+
+.cover-heading__course {
+  margin: 6px 0 0 0;
+  font-size: 52px;
+  line-height: 1.18;
+  font-weight: 700;
+  color: #0663B8;
+}
+
+.cover-group-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 40px;
+  background-color: #E5F2FB;
+  border-radius: 26px;
+  font-size: 54px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #1C8DE2;
+}
+
+/* Vùng giữa Trang bìa: Tên đề tài và danh sách 5 thành viên */
+.cover-middle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 6px 80px;
+}
+
+.cover-topic-label {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #1487D9;
+  text-transform: uppercase;
+}
+
+.cover-topic-title {
+  margin: 0;
+  text-align: center;
+  font-size: 42px;
+  line-height: 1.28;
+  font-weight: 700;
+  color: #032A90;
+  max-width: 1420px;
+}
+
+.cover-members-box {
+  width: 100%;
+  max-width: 1180px;
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid #C8DFEF;
+  border-radius: 16px;
+  padding: 16px 32px;
+}
+
+.cover-members-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 48px;
+  row-gap: 10px;
+}
+
+.cover-member-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 26px;
+  line-height: 1.35;
+  color: #06357A;
+  padding: 4px 0;
+  border-bottom: 1px solid #DFECF6;
+}
+
+.cover-member-item:last-child {
+  grid-column: 1 / -1;
+  max-width: calc(50% - 24px);
+  border-bottom: none;
+}
+
+.cover-member-item:nth-child(4) {
+  border-bottom: none;
+}
+
+.cover-member-mssv {
+  font-weight: 700;
+  color: #1487D9;
+  font-variant-numeric: tabular-nums;
+}
+
+.cover-footer {
+  text-align: center;
+  padding-bottom: 4px;
+}
+
+.cover-footer__gvhd {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.28;
+  font-weight: 500;
+  color: #1C8DE2;
+}
+
+.cover-footer__meta {
+  margin: 6px 0 0 0;
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: #1C8DE2;
+}
+
+.slide-cover .slide-number {
+  color: #5B8BB2;
+}
+
+/* --- 13. SLIDE 3: KHUNG MÔ HÌNH 3D TƯƠNG TÁC --- */
+.viewport-3d {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  background-color: #F7F7F7;
+  border: 2px solid #222222;
+  overflow: hidden;
+  cursor: grab;
+}
+
+.viewport-3d:active {
+  cursor: grabbing;
+}
+
+.viewport-3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.viewport-3d__status {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 8px 16px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid #333333;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-black);
+  pointer-events: none;
+}
+
+/* Bảng chú thích 4 nhóm bộ phận khi ở chế độ tách rời */
+.model3d-legend {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 440px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1.5px solid #222222;
+  padding: 14px 16px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.viewport-3d.is-exploded .model3d-legend {
+  display: flex;
+}
+
+.model3d-legend__title {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-black);
+  border-bottom: 1px solid #D0D0D0;
+  padding-bottom: 6px;
+}
+
+.model3d-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+
+.swatch {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid #111111;
+  flex-shrink: 0;
+}
+
+.swatch--main { background-color: #222222; }
+.swatch--sub { background-color: #555555; }
+.swatch--beam { background-color: #888888; }
+.swatch--brace { background-color: #C4C4C4; }
+
+.model3d-legend__name {
+  font-weight: 700;
+  min-width: 118px;
+  white-space: nowrap;
+}
+
+/* Nhãn nổi gắn cạnh các cụm bộ phận khi tách rời */
+.model3d-callouts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: none;
+  z-index: 6;
+}
+
+.viewport-3d.is-exploded .model3d-callouts {
+  display: block;
+}
+
+.model3d-callout {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 4px 10px;
+  background-color: rgba(255, 255, 255, 0.92);
+  border: 1px solid #222222;
+  font-size: 17px;
+  font-weight: 700;
+  color: #111111;
+  white-space: nowrap;
+}
+
+/* Phương án dự phòng khi không có WebGL */
+.model3d-fallback {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #FAFAFA;
+}
+
+.viewport-3d.is-fallback .model3d-fallback {
+  display: flex;
+}
+
+.model3d-fallback img {
+  max-width: 100%;
+  max-height: calc(100% - 48px);
+  object-fit: contain;
+}
+
+.model3d-fallback__msg {
+  margin-top: 10px;
+  font-size: 20px;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+/* Ảnh tĩnh dành riêng cho chế độ in PDF của Slide 3 */
+.model3d-print-img {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: #FAFAFA;
+}
+
+/* --- 14. SLIDE 11: CẢM ƠN --- */
+.slide-thanks {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 140px;
+  background-color: var(--color-white);
+}
+
+.thanks-rule {
+  width: 120px;
+  height: 4px;
+  background-color: var(--color-black);
+  margin: 0 auto 40px;
+}
+
+.thanks-title {
+  margin: 0 0 28px 0;
+  font-size: 72px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--color-black);
+  letter-spacing: -0.02em;
+}
+
+.thanks-sub {
+  margin: 0 0 42px 0;
+  font-size: 36px;
+  line-height: 1.45;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.thanks-meta {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+/* --- 15. CHẾ ĐỘ IN & XUẤT PDF (@media print) --- */
+@media print {
+  @page {
+    size: 20in 11.25in;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+  }
+
+  #stage {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    width: 1920px !important;
+    height: auto !important;
+    transform: none !important;
+    overflow: visible !important;
+    background: #FFFFFF !important;
+  }
+
+  .slide {
+    position: relative !important;
+    inset: auto !important;
+    width: 1920px !important;
+    height: 1080px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transition: none !important;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .slide:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  /* Ẩn canvas 3D tương tác khi in, thay bằng ảnh tĩnh từ canvas hoặc ảnh dự phòng */
+  .viewport-3d canvas,
+  .viewport-3d__status,
+  .model3d-callouts {
+    display: none !important;
+  }
+
+  .model3d-print-img {
+    display: block !important;
+  }
+}
