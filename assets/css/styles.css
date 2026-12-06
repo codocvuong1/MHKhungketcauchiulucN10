@@ -333,6 +333,136 @@ body {
   color: var(--color-black);
 }
 
+/* --- 6B. BỐ CỤC TOÀN KHUNG CHỮ (SLIDE 6 & SLIDE 11) --- */
+.slide-body--fulltext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 46px 104px 76px;
+  gap: 0;
+  container-type: inline-size;
+}
+
+.slide-body--fulltext .col-text {
+  width: 100%;
+  max-width: 100%;
+}
+
+.slide-body--fulltext .slide-title {
+  font-size: clamp(52px, 3.3cqw, 62px);
+  line-height: 1.16;
+  margin: 0 0 38px 0;
+}
+
+.slide-body--fulltext .bullet-list {
+  gap: 28px;
+}
+
+.slide-body--fulltext .bullet-list li {
+  padding-left: 38px;
+  font-size: clamp(34px, 2.15cqw, 40px);
+  line-height: 1.5;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.slide-body--fulltext .bullet-list li::before {
+  top: 0.62em;
+  width: 13px;
+  height: 13px;
+}
+
+/* --- 6C. SLIDE 7: SỰ TIẾN BỘ CỦA MÔ HÌNH (LƯỚI 4 ẢNH THEO TIẾN TRÌNH) --- */
+.slide-body--progress {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 72px 66px;
+  gap: 22px;
+  min-height: 0;
+}
+
+.slide-title--progress {
+  font-size: 52px;
+  line-height: 1.15;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.progress-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.progress-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background-color: #FAFAFA;
+  border: 1px solid var(--color-border);
+  padding: 14px;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.progress-card__media {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.progress-card__media img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+}
+
+.progress-card__caption {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-shrink: 0;
+  min-height: 62px;
+}
+
+.progress-card__num {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.progress-card__text {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 500;
+  color: var(--color-text);
+  overflow-wrap: break-word;
+}
+
 /* --- 7. VÙNG ẢNH MINH HỌA (GIỮ MÀU ẢNH GỐC) --- */
 .col-media {
   display: flex;
@@ -512,7 +642,7 @@ body {
   align-self: flex-start;
 }
 
-/* --- 11. SỐ TRANG GÓC DƯỚI PHẢI (1/11 .. 11/11) --- */
+/* --- 11. SỐ TRANG GÓC DƯỚI PHẢI (1/12 .. 12/12) --- */
 .slide-number {
   position: absolute;
   right: 52px;

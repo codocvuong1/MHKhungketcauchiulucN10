@@ -33,13 +33,18 @@
     return num;
   }
 
+  // Đồng bộ chỉ số data-slide liên tục 1..totalSlides để tránh slide trắng khi thêm/bớt slide
+  for (var idx = 0; idx < slideEls.length; idx++) {
+    slideEls[idx].setAttribute('data-slide', String(idx + 1));
+  }
+
   function showSlide(targetNum, syncHash) {
     var clamped = Math.max(1, Math.min(totalSlides, targetNum));
     currentSlide = clamped;
 
     for (var i = 0; i < slideEls.length; i++) {
       var slide = slideEls[i];
-      var num = parseInt(slide.getAttribute('data-slide'), 10) || (i + 1);
+      var num = i + 1;
       if (num === clamped) {
         slide.classList.add('is-active');
         slide.setAttribute('aria-hidden', 'false');
