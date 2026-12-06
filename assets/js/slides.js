@@ -60,9 +60,12 @@
       }
     }
 
-    // Chỉ bật vòng lặp dựng hình 3D khi đang ở Slide 3
+    // Chỉ bật vòng lặp dựng hình 3D khi đang ở Slide 3 hoặc Slide 5
     if (window.SlideModel3D && typeof window.SlideModel3D.setActive === 'function') {
       window.SlideModel3D.setActive(clamped === 3);
+    }
+    if (window.SlideColumn3D && typeof window.SlideColumn3D.setActive === 'function') {
+      window.SlideColumn3D.setActive(clamped === 5);
     }
   }
 
@@ -119,7 +122,7 @@
 
     var target = e.target;
     if (target && typeof target.closest === 'function') {
-      if (target.closest('#viewport-3d, [data-no-nav], a, button, input, select, textarea, label')) {
+      if (target.closest('#viewport-3d, #viewport-column-3d, [data-no-nav], a, button, input, select, textarea, label')) {
         return;
       }
     }
@@ -174,6 +177,9 @@
   window.addEventListener('beforeprint', function () {
     if (window.SlideModel3D && typeof window.SlideModel3D.prepareForPrint === 'function') {
       window.SlideModel3D.prepareForPrint();
+    }
+    if (window.SlideColumn3D && typeof window.SlideColumn3D.prepareForPrint === 'function') {
+      window.SlideColumn3D.prepareForPrint();
     }
   });
 

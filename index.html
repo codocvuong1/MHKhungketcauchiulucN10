@@ -46,7 +46,7 @@
         <p class="cover-footer__meta">ĐHQG-HCM - TRƯỜNG ĐH Bách Khoa. B1-801, 05/12/2026</p>
       </footer>
 
-      <div class="slide-number">1/11</div>
+      <div class="slide-number">1/12</div>
     </section>
 
     <!-- =====================================================================
@@ -87,7 +87,7 @@
         </div>
       </div>
 
-      <div class="slide-number">2/11</div>
+      <div class="slide-number">2/12</div>
     </section>
 
     <!-- =====================================================================
@@ -142,7 +142,7 @@
         </div>
       </div>
 
-      <div class="slide-number">3/11</div>
+      <div class="slide-number">3/12</div>
     </section>
 
     <!-- =====================================================================
@@ -194,13 +194,61 @@
         </div>
       </div>
 
-      <div class="slide-number">4/11</div>
+      <div class="slide-number">4/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 5: CHƯƠNG 3 - VẬT LIỆU VÀ PHƯƠNG PHÁP LIÊN KẾT
+         SLIDE 5: CHƯƠNG 2 - MÔ HÌNH 3D MÔ PHỎNG CỘT LÕI CHÍNH (BÓ CỘT)
          ===================================================================== -->
-    <section class="slide" data-slide="5" aria-label="Vật liệu và phương pháp liên kết">
+    <section class="slide" data-slide="5" aria-label="Mô hình 3D mô phỏng cột lõi chính">
+      <nav class="chapter-bar" aria-label="Tiến trình chương">
+        <ul class="chapter-steps">
+          <li>Chương 1</li>
+          <li class="sep">&middot;</li>
+          <li class="is-current">Chương 2</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 3</li>
+          <li class="sep">&middot;</li>
+          <li>Chương 4</li>
+          <li class="sep">&middot;</li>
+          <li>Kết luận</li>
+        </ul>
+        <span class="chapter-topic">Cơ sở thiết kế &amp; Gia cố</span>
+      </nav>
+
+      <div class="slide-body slide-body--column3d">
+        <h2 class="slide-title slide-title--column3d">Thiết kế ban đầu, chịu lực và giải pháp gia cố</h2>
+
+        <!-- Khung 3D mô phỏng cột bó lõi: click 1 lần bung đồng tâm, click 2 lần bung tách 3 vòng rời -->
+        <div id="viewport-column-3d" class="viewport-column-3d" data-no-nav="true" aria-label="Mô hình 3D trụ tre bó lõi 3 vòng đồng tâm">
+          <div class="column3d-hud" aria-live="polite">
+            <span id="column3d-dot" class="column3d-dot" aria-hidden="true"></span>
+            <span id="column3d-hint">Trụ bó hoàn chỉnh · Click 1 lần: Bung đồng tâm · Click 2 lần: Tách 3 vòng rời</span>
+          </div>
+
+          <div class="column3d-controls">
+            <button id="column3d-btn-top" type="button" class="column3d-btn" aria-pressed="false" title="Nhìn thẳng từ trên xuống kiểm tra mặt cắt 3 vòng đồng tâm">Mặt cắt</button>
+            <button id="column3d-btn-reset" type="button" class="column3d-btn" title="Đặt lại góc nhìn và gom trụ về trạng thái ban đầu">Đặt lại</button>
+          </div>
+
+          <!-- Dự phòng nếu trình duyệt không hỗ trợ WebGL -->
+          <div class="model3d-fallback">
+            <img src="assets/images/img_04_cot_loi.jpg" alt="Sơ đồ cấu tạo cột lõi chính thay thế cho mô hình 3D">
+            <div class="model3d-fallback__msg">Trình duyệt không hỗ trợ WebGL — đang hiển thị sơ đồ tĩnh thay thế.</div>
+          </div>
+
+          <!-- Ảnh tĩnh dùng khi xuất PDF -->
+          <img id="column3d-print-img" class="model3d-print-img" src="assets/images/img_04_cot_loi.jpg" alt="Ảnh mô hình 3D cột lõi chính dùng khi in PDF">
+        </div>
+      </div>
+
+      <div class="slide-number">5/12</div>
+    </section>
+
+    <!-- =====================================================================
+         SLIDE 6: CHƯƠNG 3 - VẬT LIỆU VÀ PHƯƠNG PHÁP LIÊN KẾT
+         ===================================================================== -->
+    <section class="slide" data-slide="6" aria-label="Vật liệu và phương pháp liên kết">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -237,13 +285,13 @@
         </div>
       </div>
 
-      <div class="slide-number">5/11</div>
+      <div class="slide-number">6/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 6: CHƯƠNG 3 - QUÁ TRÌNH THI CÔNG THỰC TẾ
+         SLIDE 7: CHƯƠNG 3 - QUÁ TRÌNH THI CÔNG THỰC TẾ
          ===================================================================== -->
-    <section class="slide" data-slide="6" aria-label="Quá trình thi công thực tế">
+    <section class="slide" data-slide="7" aria-label="Quá trình thi công thực tế">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -277,13 +325,13 @@
         </div>
       </div>
 
-      <div class="slide-number">6/11</div>
+      <div class="slide-number">7/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 7: CHƯƠNG 4 - PHƯƠNG PHÁP THỰC NGHIỆM THỬ TẢI
+         SLIDE 8: CHƯƠNG 4 - PHƯƠNG PHÁP THỰC NGHIỆM THỬ TẢI
          ===================================================================== -->
-    <section class="slide" data-slide="7" aria-label="Phương pháp thử tải">
+    <section class="slide" data-slide="8" aria-label="Phương pháp thử tải">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -317,13 +365,13 @@
         </div>
       </div>
 
-      <div class="slide-number">7/11</div>
+      <div class="slide-number">8/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 8: CHƯƠNG 4 - KẾT QUẢ THỬ TẢI HIỆN TẠI (~35 KG)
+         SLIDE 9: CHƯƠNG 4 - KẾT QUẢ THỬ TẢI HIỆN TẠI (~35 KG)
          ===================================================================== -->
-    <section class="slide" data-slide="8" aria-label="Kết quả thử tải">
+    <section class="slide" data-slide="9" aria-label="Kết quả thử tải">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -381,13 +429,13 @@
         </div>
       </div>
 
-      <div class="slide-number">8/11</div>
+      <div class="slide-number">9/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 9: CHƯƠNG 4 - ĐÁNH GIÁ BIẾN DẠNG VÀ NGUYÊN NHÂN
+         SLIDE 10: CHƯƠNG 4 - ĐÁNH GIÁ BIẾN DẠNG VÀ NGUYÊN NHÂN
          ===================================================================== -->
-    <section class="slide" data-slide="9" aria-label="Đánh giá biến dạng">
+    <section class="slide" data-slide="10" aria-label="Đánh giá biến dạng">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -420,13 +468,13 @@
         </div>
       </div>
 
-      <div class="slide-number">9/11</div>
+      <div class="slide-number">10/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 10: KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM (BẢN NHÁP ĐỀ XUẤT ĐÃ DUYỆT)
+         SLIDE 11: KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM (BẢN NHÁP ĐỀ XUẤT ĐÃ DUYỆT)
          ===================================================================== -->
-    <section class="slide" data-slide="10" aria-label="Kết luận và bài học kinh nghiệm">
+    <section class="slide" data-slide="11" aria-label="Kết luận và bài học kinh nghiệm">
       <nav class="chapter-bar" aria-label="Tiến trình chương">
         <ul class="chapter-steps">
           <li>Chương 1</li>
@@ -461,13 +509,13 @@
         </div>
       </div>
 
-      <div class="slide-number">10/11</div>
+      <div class="slide-number">11/12</div>
     </section>
 
     <!-- =====================================================================
-         SLIDE 11: CẢM ƠN (ẨN THANH CHƯƠNG)
+         SLIDE 12: CẢM ƠN (ẨN THANH CHƯƠNG)
          ===================================================================== -->
-    <section class="slide slide-thanks" data-slide="11" aria-label="Cảm ơn">
+    <section class="slide slide-thanks" data-slide="12" aria-label="Cảm ơn">
       <div class="thanks-rule" aria-hidden="true"></div>
       <h2 class="thanks-title">CẢM ƠN ĐÃ LẮNG NGHE</h2>
       <p class="thanks-sub">Trân trọng cảm ơn cô Bùi Phương Trinh và các bạn đã theo dõi phần trình bày của Nhóm 10.</p>
@@ -475,7 +523,7 @@
         Đề tài: Mô hình khung kết cấu chịu lực cho công trình xây dựng dân dụng<br>
         Khoa Kỹ thuật Xây dựng — Trường Đại học Bách Khoa (ĐHQG-HCM)
       </p>
-      <div class="slide-number">11/11</div>
+      <div class="slide-number">12/12</div>
     </section>
 
   </main>
@@ -483,6 +531,7 @@
   <!-- Nạp Three.js r128 bản UMD (không module) rồi nạp script mô hình 3D và điều khiển slide -->
   <script src="assets/libs/three.min.js"></script>
   <script src="assets/js/model3d.js"></script>
+  <script src="assets/js/column3d.js"></script>
   <script src="assets/js/slides.js"></script>
 </body>
 </html>
