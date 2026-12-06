@@ -15,6 +15,8 @@
   var viewport = document.getElementById('viewport-column-3d');
   if (!viewport) return;
 
+  var slideEl = viewport.closest ? viewport.closest('.slide') : null;
+
   var hintEl = document.getElementById('column3d-hint');
   var dotEl = document.getElementById('column3d-dot');
   var btnTop = document.getElementById('column3d-btn-top');
@@ -132,11 +134,11 @@
     isPresetTransition: false
   };
 
-  var CLICK_DELAY_MS = 260;
-  var MOUSE_DRAG_THRESHOLD = 6;
-  var TOUCH_DRAG_THRESHOLD = 10;
-  var MAX_CLICK_DURATION = 400;
-  var DOUBLE_CLICK_MAX_DIST = 24;
+  var CLICK_DELAY_MS = 280;
+  var MOUSE_DRAG_THRESHOLD = 8;
+  var TOUCH_DRAG_THRESHOLD = 12;
+  var MAX_CLICK_DURATION = 600;
+  var DOUBLE_CLICK_MAX_DIST = 36;
 
   var clickTimer = null;
   var lastClickTime = 0;
@@ -929,7 +931,33 @@
     }
   }
 
+  function setActiveState(active) {
+    var next = !!active;
+    if (next === isActive && (!next || isRendering)) return;
+    isActive = next;
+    if (isActive) {
+      startLoop();
+    } else {
+      stopLoop();
+    }
+  }
+
+  function syncActiveFromSlide() {
+    if (!slideEl) {
+      setActiveState(true);
+      return;
+    }
+    setActiveState(slideEl.classList.contains('is-active'));
+  }
+
+  function ensureActiveOnInteraction() {
+    if (!isActive && (!slideEl || slideEl.classList.contains('is-active'))) {
+      setActiveState(true);
+    }
+  }
+
   function setMode(nextMode) {
+    ensureActiveOnInteraction();
     mode = nextMode;
     isTopView = false;
 
@@ -1045,6 +1073,7 @@
     dom.addEventListener('mousedown', function (e) {
       // Bỏ qua chuột phải (e.button === 2) để giữ thao tác tiến slide của slides.js
       if (e.button !== 0 && e.button !== 1) return;
+      ensureActiveOnInteraction();
       pointerState.isDown = true;
       pointerState.button = e.button;
       pointerState.lastX = e.clientX;
@@ -1105,6 +1134,7 @@
 
     dom.addEventListener('wheel', function (e) {
       e.preventDefault();
+      ensureActiveOnInteraction();
       camState.isPresetTransition = false;
       var zoomFactor = 1 + e.deltaY * 0.0011;
       camState.desiredRadius = THREE.MathUtils.clamp(
@@ -1117,6 +1147,7 @@
     // Cảm ứng 1 ngón (chạm/xoay) & 2 ngón (phóng to/kéo)
     dom.addEventListener('touchstart', function (e) {
       e.preventDefault();
+      ensureActiveOnInteraction();
       camState.isPresetTransition = false;
 
       if (e.touches.length === 1) {
@@ -1208,6 +1239,7 @@
     if (btnTop) {
       btnTop.addEventListener('click', function (e) {
         e.stopPropagation();
+        ensureActiveOnInteraction();
         clearPendingClick();
         isTopView = !isTopView;
         if (isTopView) {
@@ -1226,6 +1258,7 @@
     if (btnReset) {
       btnReset.addEventListener('click', function (e) {
         e.stopPropagation();
+        ensureActiveOnInteraction();
         clearPendingClick();
         setMode('assembled');
       });
@@ -1470,14 +1503,23 @@
     return;
   }
 
+  // Tự động kích hoạt vòng lặp khi Slide 5 hiển thị (ngay cả khi slides.js bị cache bản cũ)
+  if (slideEl && typeof window.MutationObserver !== 'undefined') {
+    var slideObserver = new window.MutationObserver(function () {
+      syncActiveFromSlide();
+    });
+    slideObserver.observe(slideEl, { attributes: true, attributeFilter: ['class'] });
+  }
+  window.addEventListener('hashchange', function () {
+    window.setTimeout(syncActiveFromSlide, 0);
+  });
+  window.addEventListener('load', syncActiveFromSlide);
+  syncActiveFromSlide();
+  window.setTimeout(syncActiveFromSlide, 0);
+
   window.SlideColumn3D = {
     setActive: function (active) {
-      isActive = !!active;
-      if (isActive) {
-        startLoop();
-      } else {
-        stopLoop();
-      }
+      setActiveState(active);
     },
     prepareForPrint: function () {
       if (!renderer || !scene || !camera || !printImgEl) return;
